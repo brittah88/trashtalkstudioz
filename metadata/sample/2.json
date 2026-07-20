@@ -1,0 +1,23 @@
+{
+  "name": "TrashTalk Studioz #2",
+  "description": "TrashTalk Studioz — an NFT collection on Base.",
+  "image": "ipfs://REPLACE_WITH_YOUR_IMAGES_CID/placeholder.svg",
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Landfill Orange"
+    },
+    {
+      "trait_type": "Character",
+      "value": "Curb Alley Cat"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Bottle Cap Crown"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Cracked Lens"
+    }
+  ]
+}

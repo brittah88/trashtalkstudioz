@@ -1,0 +1,23 @@
+{
+  "name": "TrashTalk Studioz #3",
+  "description": "TrashTalk Studioz — an NFT collection on Base.",
+  "image": "ipfs://REPLACE_WITH_YOUR_IMAGES_CID/placeholder.svg",
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Midnight Trash"
+    },
+    {
+      "trait_type": "Character",
+      "value": "Can Crusher"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Rusty Chain"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Bug Eyes"
+    }
+  ]
+}

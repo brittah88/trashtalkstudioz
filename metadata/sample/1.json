@@ -1,0 +1,23 @@
+{
+  "name": "TrashTalk Studioz #1",
+  "description": "TrashTalk Studioz — an NFT collection on Base.",
+  "image": "ipfs://REPLACE_WITH_YOUR_IMAGES_CID/placeholder.svg",
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Dumpster Purple"
+    },
+    {
+      "trait_type": "Character",
+      "value": "Bin Diver"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Glowing Green"
+    }
+  ]
+}
